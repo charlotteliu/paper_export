@@ -1,0 +1,16 @@
+{
+  "status": "pass",
+  "input_pdf": "examples/sample-paper.pdf",
+  "output_txt": "examples/sample-paper.txt",
+  "pdf_sha256": "2d6d0ffe5324b243ef28efa9afa15119003551e6e7a63be04a73afbf9dfde32a",
+  "txt_sha256": "d96c31d8f68899ae1d6acf0a6cd9cf749b41166fa1fd9b0b7800de96773acca2",
+  "pages": 2,
+  "exported_characters": 1667,
+  "primary_tokens": 84,
+  "secondary_tokens": 84,
+  "secondary_token_coverage": 1.0,
+  "table_count": 1,
+  "image_count": 0,
+  "annotation_count": 0,
+  "issues": []
+}

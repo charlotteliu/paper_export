@@ -1,0 +1,51 @@
+Source PDF: sample-paper.pdf
+Pages: 2
+PDF SHA256: 2d6d0ffe5324b243ef28efa9afa15119003551e6e7a63be04a73afbf9dfde32a
+
+[PDF Metadata]
+Author: Paper PDF Exporter
+CreationDate: D:20260702161427+08'00'
+Creator: anonymous
+Keywords: 
+ModDate: D:20260702161427+08'00'
+Producer: ReportLab PDF Library - (opensource)
+Subject: unspecified
+Title: Sample Verified Export Paper
+Trapped: /False
+
+[Export Notes]
+The body below preserves extractable text in page order.
+Tables are repeated in Markdown form to preserve cell boundaries.
+Images and figures that cannot be represented in TXT are recorded as placeholders.
+
+=== Page 1 ===
+A Verified PDF Export Method for Research Papers
+Abstract
+This sample paper exists to validate complete PDF-to-TXT export.
+The exporter preserves headings, paragraphs, table content, page order, and references.
+1. Introduction
+PDF conversion is risky because tools may silently omit sections or structured values.
+2. Method
+The exporter cross-checks pdfplumber output against pypdf output before certification.
+Table 1. Completeness checks
+Check Purpose
+Token coverage Detect dropped prose
+Table cells Preserve structured values
+Page 1
+
+[Tables on page 1]
+Table 1.1
+| Check | Purpose |
+| --- | --- |
+| Token coverage | Detect dropped prose |
+| Table cells | Preserve structured values |
+
+=== Page 2 ===
+3. Results
+The TXT output contains the abstract, method, results, limitations, and references.
+4. Limitations
+Visual-only figures require OCR or human review because TXT cannot encode pixels.
+References
+[1] A. Researcher, Verified extraction for scholarly archives, 2026.
+[2] B. Engineer, Completeness checks for document conversion, 2026.
+Page 2
